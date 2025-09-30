@@ -1,6 +1,14 @@
+<script setup>
+import { useFlash } from '@/composables/useFlase'
+
+let { flash } = useFlash()
+</script>
 <template>
   <div class="about">
     <h1>This is an about page</h1>
+    <p>
+      <button @click="flash('Info!', 'You are in danger.', 'error')">Click me</button>
+    </p>
   </div>
 </template>
 
