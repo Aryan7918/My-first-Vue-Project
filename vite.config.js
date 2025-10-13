@@ -12,5 +12,5 @@ export default defineConfig({
       '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
   },
-  base: '/my-first-vue-project',
+  base: '/My-first-Vue-Project',
 })
